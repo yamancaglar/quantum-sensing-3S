@@ -1,0 +1,59 @@
+.segmented {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.segmented__item {
+  flex: 1;
+  border: 0;
+  background: none;
+  padding: 7px 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.segmented__item[aria-selected="true"] {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.segmented__item:disabled {
+  cursor: not-allowed;
+}
+
+.segmented__item[aria-selected="true"]:disabled {
+  background: var(--accent-locked);
+}
+
+/* the larger Live / History switch in the top bar */
+.segmented--mode {
+  width: 224px;
+}
+
+.segmented--mode .segmented__item {
+  padding: 8px 0;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+.segmented__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.segmented__item[aria-selected="false"] .segmented__dot {
+  display: none;
+}

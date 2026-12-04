@@ -1,0 +1,66 @@
+.dialog {
+  width: min(440px, calc(100vw - 32px));
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 12px 40px rgba(39, 39, 42, 0.18);
+}
+
+.dialog::backdrop {
+  background: rgba(39, 39, 42, 0.45);
+}
+
+.dialog__form {
+  padding: 22px 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dialog__title {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.dialog__text {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-3);
+}
+
+.dialog__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.dialog__actions .btn {
+  width: auto;
+  padding: 10px 16px;
+}
+
+.dialog__spacer {
+  flex: 1;
+}
+
+.dialog__cancel {
+  border: 0;
+  background: none;
+  padding: 10px 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.dialog__cancel:hover {
+  color: var(--ink);
+}

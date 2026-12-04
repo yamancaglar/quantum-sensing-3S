@@ -1,0 +1,33 @@
+.progress {
+  flex-shrink: 0;
+  padding: 12px 18px;
+}
+
+.progress__row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.progress__row .cap {
+  color: var(--ink-2);
+}
+
+.progress__track {
+  height: 8px;
+  background: #e4e4e7;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress__fill {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+}
+
+.progress__message {
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: var(--danger);
+}

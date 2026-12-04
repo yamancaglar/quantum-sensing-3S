@@ -1,0 +1,10 @@
+# macOS folder settings
+.DS_Store
+
+# local editor and tool settings
+.claude/
+.vscode/
+.idea/
+
+# presentations and other files that are not part of the website
+presentation/

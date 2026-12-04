@@ -1,0 +1,35 @@
+:root {
+  --bg: #f3f3f1;
+  --panel: #ffffff;
+  --line: #d4d4d8;
+  --line-soft: #ececea;
+  --locked-bg: #f4f4f5;
+
+  --ink: #27272a;
+  --ink-2: #3f3f46;
+  --ink-3: #52525b;
+  --muted: #71717a;
+  --faint: #a1a1aa;
+  --faint-2: #b4b4bb;
+
+  --accent: #3f5b7a;
+  --accent-soft: #e6ecf2;
+  --accent-locked: #9aa8b6;
+  --ok: #4d7c5f;
+  --warn: #a8782a;
+  --danger: #a63244;
+
+  --grid: #ececea;
+  --axis: #a1a1aa;
+  --tick-label: #8b8b93;
+  --guide: #c9d1d9;
+  --trace-compare: #8d8d96;
+  --trace-compare-2: #5f5f68;
+
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --radius: 3px;
+  --rail-width: 320px;
+  --topbar-height: 56px;
+}

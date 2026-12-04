@@ -1,0 +1,200 @@
+.chart {
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+}
+
+.chart--dragging {
+  cursor: grabbing;
+}
+
+.chart__plot {
+  position: absolute;
+  inset: 0;
+}
+
+.chart svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.chart__tools {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: default;
+}
+
+.chart__btn {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--ink-3);
+  padding: 0;
+}
+
+.chart__btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.chart__btn:disabled {
+  color: var(--faint-2);
+  background: #fafafa;
+  border-color: var(--line-soft);
+}
+
+.chart__zoom {
+  font-size: 11px;
+  color: var(--accent);
+  margin-right: 4px;
+}
+
+.chart__grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+}
+
+.chart__axis {
+  stroke: var(--axis);
+  stroke-width: 1;
+}
+
+.chart__guide {
+  stroke: var(--guide);
+  stroke-dasharray: 3 4;
+}
+
+.chart__tick {
+  fill: var(--tick-label);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.chart__guide-label {
+  fill: var(--tick-label);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.chart__title {
+  fill: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.chart__note {
+  fill: var(--tick-label);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.chart__cursor-line {
+  stroke: var(--accent);
+  stroke-width: 1;
+}
+
+.chart__cursor-dot {
+  fill: var(--accent);
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.chart__marker-dot {
+  fill: #fff;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.chart__marker-label {
+  fill: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* data traces, also used for the legend swatches */
+.trace {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.trace--primary {
+  stroke: var(--accent);
+}
+
+.trace--ghost {
+  stroke: var(--accent);
+  stroke-opacity: 0.3;
+}
+
+.trace--compare {
+  stroke: var(--trace-compare);
+  stroke-dasharray: 6 5;
+}
+
+.trace--compare2 {
+  stroke: var(--trace-compare-2);
+  stroke-dasharray: 2 4;
+}
+
+/* hover readout */
+.chart__hover-line {
+  stroke: var(--ink-3);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.chart__hover-dot {
+  fill: var(--panel);
+  stroke-width: 2;
+}
+
+.chart__hover-dot--primary,
+.chart__hover-dot--ghost {
+  stroke: var(--accent);
+}
+
+.chart__hover-dot--compare {
+  stroke: var(--trace-compare);
+}
+
+.chart__hover-dot--compare2 {
+  stroke: var(--trace-compare-2);
+}
+
+.chart__badge {
+  fill: var(--ink);
+}
+
+.chart__badge-text {
+  fill: var(--panel);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.chart__hover-box {
+  fill: var(--panel);
+  stroke: var(--line);
+}
+
+.chart__hover-text {
+  fill: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}

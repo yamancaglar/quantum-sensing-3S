@@ -1,0 +1,173 @@
+.run-list {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.run-list__head {
+  padding: 14px 14px 12px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.run-list__filters {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.run-list__rows {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.run-list__empty {
+  padding: 24px 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.run-list__foot {
+  padding: 10px 14px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 10px;
+  color: var(--tick-label);
+}
+
+.run-item {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--panel);
+}
+
+.run-item:hover {
+  background: #fafafa;
+}
+
+.run-item--primary,
+.run-item--primary:hover {
+  background: var(--accent-soft);
+}
+
+.run-item--compare,
+.run-item--compare:hover {
+  background: var(--locked-bg);
+}
+
+.run-row {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 6px 10px 14px;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
+.run-row__delete {
+  width: 40px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: none;
+  color: var(--faint-2);
+}
+
+.run-row__delete:hover {
+  color: var(--danger);
+  background: rgba(166, 50, 68, 0.08);
+}
+
+.run-row__check {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  border: 1px solid var(--faint-2);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.run-item--primary .run-row__check {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.run-item--compare .run-row__check {
+  background: var(--muted);
+  border-color: var(--muted);
+}
+
+.run-row__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.run-row__title {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 12.5px;
+}
+
+.run-row__id {
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.run-row__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.run-row__label--none {
+  color: #c4c4cb;
+}
+
+.run-row__when {
+  margin-top: 3px;
+  font-size: 10px;
+  color: var(--tick-label);
+}
+
+.run-row__spark {
+  flex-shrink: 0;
+}
+
+/* shown instead of the preview curve: the run's measured field */
+.run-row__value {
+  flex-shrink: 0;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.run-item--primary .run-row__value {
+  color: var(--accent);
+}
+
+.run-row__spark path {
+  fill: none;
+  stroke: var(--faint);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.run-item--primary .run-row__spark path {
+  stroke: var(--accent);
+}
+
+.run-item--compare .run-row__spark path {
+  stroke: var(--muted);
+}
